@@ -24,7 +24,7 @@ The lab demonstrates how ACLs enforce network security policies and how access r
 
 ## Network Requirements
 - For the standard ACL, filtering HR's source address to restrict access to the server is best demonstrated closer to the destination, such as R2's LAN interface outbound.
-- For the extended ACL, filtering HTTP traffic from SALES to the server should occur on R1's WAN interface outbound.- Apply ACLs to the appropriate router interfaces.
+- For the extended ACL, filtering HTTP traffic from SALES to the server should occur on R1's WAN interface inbound.- Apply ACLs to the appropriate router interfaces.
 - Verify permitted and denied traffic.
 - Troubleshoot ACL behavior and confirm expected results.
 
